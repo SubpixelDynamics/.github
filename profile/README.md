@@ -42,6 +42,8 @@ Please open an issue in the relevant project with your CPU, card, VRAM, driver v
 
 [**Game Catalogue**](https://github.com/SubpixelDynamics/Game-Catalogue) tracks 340 distinct game and platform combinations across our Unreal Engine 1 and Glide lists. It also compares the rendering options in 157 PC releases. We’re using it to choose candidates for investigation.
 
+[**Hardware Catalogue**](https://github.com/SubpixelDynamics/Hardware-Catalogue) connects graphics cards to their APIs and SDK versions. Look up a card to see its development kits and 86Box coverage, or start with an SDK to find the processors it targets.
+
 - **Unreal Engine 1** — We’ve collected 34 SDK variants. We want to check whether the renderer interfaces in Rune and Star Trek: Deep Space Nine – The Fallen match the retail games.
 - **Glide** — We’ll compare the calls used by other Windows games against the ones Glide2-CIF already handles. Diablo II’s Glide 3 path would need separate work.
 - **OpenGL** — [CIFCore](https://github.com/SubpixelDynamics/CIFCore) already handles display management, texture caching and rendering for Quake2-CIF and Glide2-CIF. We want to explore GLQuake and a MiniGL implementation using that shared library.
